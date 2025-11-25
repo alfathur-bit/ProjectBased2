@@ -1,0 +1,15 @@
+./Marketing/Documents/doc1.pdf
+./Marketing/Documents/doc4.pdf
+./Marketing/Documents/doc3.pdf
+./Marketing/Documents/doc2.pdf
+./Marketing/Documents/doc5.pdf
+./Engineering/Documents/doc1.pdf
+./Engineering/Documents/doc4.pdf
+./Engineering/Documents/doc3.pdf
+./Engineering/Documents/doc2.pdf
+./Engineering/Documents/doc5.pdf
+./HR/Documents/doc1.pdf
+./HR/Documents/doc4.pdf
+./HR/Documents/doc3.pdf
+./HR/Documents/doc2.pdf
+./HR/Documents/doc5.pdf
